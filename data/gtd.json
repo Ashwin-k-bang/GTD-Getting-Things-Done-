@@ -581,15 +581,15 @@
   },
   {
    "cat": "mwfu759ip44xi",
-   "done": false,
-   "doneAt": 0,
+   "done": true,
+   "doneAt": 1796276072773,
    "name": "Cmplete DSC registration",
    "dl": "2026-11-16",
    "min": 0,
    "notes": "",
    "id": "mwgc8vzlm9w4t",
    "created": 1794656673777,
-   "updated": 1794741664507,
+   "updated": 1796276072773,
    "failed": false,
    "failedAt": 0
   },
@@ -607,15 +607,15 @@
   },
   {
    "cat": "mw81fgetwo761",
-   "done": false,
-   "doneAt": 0,
+   "done": true,
+   "doneAt": 1796276074475,
    "name": "wash chemda cloth",
    "dl": "2026-11-15",
    "min": 15,
    "notes": "",
    "id": "mwha0ggonir76",
    "created": 1794713387352,
-   "updated": 1794886226512
+   "updated": 1796276074475
   },
   {
    "cat": "mw81fgetwo761",
