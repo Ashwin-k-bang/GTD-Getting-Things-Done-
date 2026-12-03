@@ -603,7 +603,9 @@
    "notes": "",
    "id": "mwglug13qhlhl",
    "created": 1794672796071,
-   "updated": 1794672796071
+   "updated": 1796276113253,
+   "failed": true,
+   "failedAt": 1796276113253
   },
   {
    "cat": "mw81fgetwo761",
