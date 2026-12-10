@@ -876,15 +876,15 @@
   },
   {
    "cat": "mw81fcld7eabi",
-   "done": false,
-   "doneAt": 0,
+   "done": true,
+   "doneAt": 1796902503451,
    "name": "Get 5000 from abhudaya",
    "dl": "2026-12-03",
    "min": 0,
    "notes": "",
    "id": "mx74fmu83yehr",
    "created": 1796276138336,
-   "updated": 1796276138336
+   "updated": 1796902503451
   },
   {
    "cat": "mw81f5nc38hxf",
