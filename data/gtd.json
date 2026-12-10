@@ -674,15 +674,15 @@
   },
   {
    "cat": "mw81fgetwo761",
-   "done": false,
-   "doneAt": 0,
+   "done": true,
+   "doneAt": 1796902497332,
    "name": "Cut  white hair",
    "dl": "2026-11-16",
    "min": 30,
    "notes": "",
    "id": "mwhrxlsvhkmne",
    "created": 1794743487391,
-   "updated": 1794886216577
+   "updated": 1796902497332
   },
   {
    "cat": "mw81fgetwo761",
@@ -737,15 +737,15 @@
   },
   {
    "cat": "mwfu759ip44xi",
-   "done": false,
-   "doneAt": 0,
+   "done": true,
+   "doneAt": 1796902499558,
    "name": "See market for 1hr",
    "dl": "2026-11-16",
    "min": 0,
    "notes": "",
    "id": "mwistsb7cvrtl",
    "created": 1794805454995,
-   "updated": 1794805454995
+   "updated": 1796902499558
   },
   {
    "cat": "mw81fgetwo761",
