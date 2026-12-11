@@ -915,15 +915,15 @@
   },
   {
    "cat": "mw81fgetwo761",
-   "done": false,
-   "doneAt": 0,
+   "done": true,
+   "doneAt": 1797019329317,
    "name": "Controller fix",
    "dl": "2026-12-10",
    "min": 0,
    "notes": "",
    "id": "mxhhdq5ux689e",
    "created": 1796902546098,
-   "updated": 1796972392405
+   "updated": 1797019329317
   },
   {
    "cat": "mw81fgetwo761",
@@ -939,15 +939,15 @@
   },
   {
    "cat": "mw81fgetwo761",
-   "done": false,
-   "doneAt": 0,
+   "done": true,
+   "doneAt": 1797019332389,
    "name": "See controllers",
    "dl": "2026-12-11",
    "min": 0,
    "notes": "",
    "id": "mximyjizd0o3i",
    "created": 1796972381531,
-   "updated": 1796972381531
+   "updated": 1797019332389
   }
  ],
  "rems": [
