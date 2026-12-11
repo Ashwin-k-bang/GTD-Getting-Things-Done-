@@ -915,27 +915,39 @@
   },
   {
    "cat": "mw81fgetwo761",
-   "done": false,
-   "doneAt": 0,
+   "done": true,
+   "doneAt": 1796972385038,
    "name": "Controller fix",
    "dl": "2026-12-10",
    "min": 0,
    "notes": "",
    "id": "mxhhdq5ux689e",
    "created": 1796902546098,
-   "updated": 1796902546098
+   "updated": 1796972385038
   },
   {
    "cat": "mw81fgetwo761",
-   "done": false,
-   "doneAt": 0,
+   "done": true,
+   "doneAt": 1796972383681,
    "name": "Oats and masala",
    "dl": "2026-12-10",
    "min": 0,
    "notes": "",
    "id": "mxhhet6bawf44",
    "created": 1796902596659,
-   "updated": 1796902596659
+   "updated": 1796972383681
+  },
+  {
+   "cat": "mw81fgetwo761",
+   "done": false,
+   "doneAt": 0,
+   "name": "See controllers",
+   "dl": "2026-12-11",
+   "min": 0,
+   "notes": "",
+   "id": "mximyjizd0o3i",
+   "created": 1796972381531,
+   "updated": 1796972381531
   }
  ],
  "rems": [
