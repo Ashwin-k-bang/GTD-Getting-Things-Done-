@@ -527,9 +527,10 @@
    "notes": "",
    "id": "mwfzlh0jtp8en",
    "created": 1794635425891,
-   "updated": 1796902519938,
+   "updated": 1797429319504,
    "failed": true,
-   "failedAt": 1796902519938
+   "failedAt": 1796902519938,
+   "deleted": true
   },
   {
    "cat": "mw81f5nc38hxf",
