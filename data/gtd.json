@@ -254,9 +254,10 @@
    "notes": "",
    "id": "mwa8gzepx8648",
    "created": 1794287535937,
-   "updated": 1795368174213,
+   "updated": 1798263831555,
    "failed": true,
-   "failedAt": 1795368174213
+   "failedAt": 1795368174213,
+   "deleted": true
   },
   {
    "cat": "mw81fgetwo761",
@@ -1034,7 +1035,8 @@
    "notes": "",
    "id": "mxvz5r7cpqirx",
    "created": 1797778933752,
-   "updated": 1797778933752
+   "updated": 1798263835850,
+   "deleted": true
   }
  ],
  "rems": [
