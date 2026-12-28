@@ -410,9 +410,10 @@
    "notes": "",
    "id": "mwfsyclofph9z",
    "created": 1794624269388,
-   "updated": 1794799113488,
+   "updated": 1798454414533,
    "failed": true,
-   "failedAt": 1794799113488
+   "failedAt": 1794799113488,
+   "deleted": true
   },
   {
    "cat": "mw81f8gj6hoct",
@@ -424,9 +425,10 @@
    "notes": "",
    "id": "mwfsymlgcwzhv",
    "created": 1794624282340,
-   "updated": 1794799125267,
+   "updated": 1798454413305,
    "failed": true,
-   "failedAt": 1794799125267
+   "failedAt": 1794799125267,
+   "deleted": true
   },
   {
    "cat": "mw81f8gj6hoct",
@@ -438,9 +440,10 @@
    "notes": "",
    "id": "mwfsyuwsw9yo6",
    "created": 1794624293116,
-   "updated": 1794799126396,
+   "updated": 1798454411650,
    "failed": true,
-   "failedAt": 1794799126396
+   "failedAt": 1794799126396,
+   "deleted": true
   },
   {
    "cat": "mw81f5nc38hxf",
@@ -775,9 +778,10 @@
    "notes": "",
    "id": "mwk4y3nk5ohli",
    "created": 1794886277888,
-   "updated": 1795368154090,
+   "updated": 1798454407538,
    "failed": true,
-   "failedAt": 1795368154090
+   "failedAt": 1795368154090,
+   "deleted": true
   },
   {
    "cat": "mw81f8gj6hoct",
@@ -789,9 +793,10 @@
    "notes": "",
    "id": "mwk4y9o753jpz",
    "created": 1794886285687,
-   "updated": 1795319826717,
+   "updated": 1798454409562,
    "failed": true,
-   "failedAt": 1795319826717
+   "failedAt": 1795319826717,
+   "deleted": true
   },
   {
    "cat": "mw81f5nc38hxf",
