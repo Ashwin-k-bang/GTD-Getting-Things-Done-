@@ -905,15 +905,15 @@
   },
   {
    "cat": "mw81fgetwo761",
-   "done": false,
-   "doneAt": 0,
+   "done": true,
+   "doneAt": 1798454371404,
    "name": "Watch strap",
    "dl": "2026-12-10",
    "min": 0,
    "notes": "",
    "id": "mxhhdk7pj4ika",
    "created": 1796902538389,
-   "updated": 1796902538389
+   "updated": 1798454371404
   },
   {
    "cat": "mw81fgetwo761",
@@ -1015,15 +1015,15 @@
   },
   {
    "cat": "mwfu759ip44xi",
-   "done": false,
-   "doneAt": 0,
+   "done": true,
+   "doneAt": 1798454370247,
    "name": "Pirate helium 10",
    "dl": "2026-12-18",
    "min": 0,
    "notes": "",
    "id": "mxt79ve12di7v",
    "created": 1797611164201,
-   "updated": 1797611164201
+   "updated": 1798454370247
   },
   {
    "cat": "mw81fgetwo761",
