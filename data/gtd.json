@@ -971,15 +971,15 @@
   },
   {
    "cat": "mw81f8gj6hoct",
-   "done": false,
-   "doneAt": 0,
+   "done": true,
+   "doneAt": 1798610045675,
    "name": "Test 15 section score writ",
    "dl": "2026-12-14",
    "min": 0,
    "notes": "",
    "id": "mxmqxiw3maq8b",
    "created": 1797220917219,
-   "updated": 1797220917219
+   "updated": 1798610045675
   },
   {
    "cat": "mw81fgetwo761",
